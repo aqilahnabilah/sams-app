@@ -1,6 +1,23 @@
-# SAMS — Student Management Application
+# SAMS — Student & Academic Management System
 
 SAMS is a mobile application developed as a university group project using Flutter and Firebase. It brings student attendance, subject registration, student fees and co-curriculum management into one application.
+
+## App screenshots
+
+<table>
+  <tr>
+    <th>Login</th>
+    <th>Student Dashboard</th>
+    <th>Pusat ADAB Dashboard</th>
+  </tr>
+  <tr>
+    <td><img src="screenshots/login.webp" alt="SAMS login screen" width="220"></td>
+    <td><img src="screenshots/student-dashboard.webp" alt="Student dashboard with the co-curriculum menu" width="220"></td>
+    <td><img src="screenshots/adab-dashboard.webp" alt="Pusat ADAB dashboard with Verify Claims and Add Module" width="220"></td>
+  </tr>
+</table>
+
+These screens show the shared app and the entry points to my co-curriculum module.
 
 ## My contribution — Manage Co-curriculum
 
